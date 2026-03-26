@@ -1,0 +1,201 @@
+<resources>
+    <string name="loans">Loans</string>
+
+    <string name="amount">Amount</string>
+    <string name="term">Term</string>
+    <string name="interest_rate">Interest rate</string>
+    <string name="grace_period">Grace period</string>
+    <string name="limit">Limit</string>
+
+    <string name="loan_max_amount">Up to a %s %s</string>
+    <string name="loan_interest_rate">From %s%% per annum</string>
+
+    <plurals name="loan_term_days">
+        <item quantity="one">Up to %s day</item>
+        <item quantity="other">Up to %s days</item>
+    </plurals>
+
+    <plurals name="loan_term_months">
+        <item quantity="one">Up to %s month</item>
+        <item quantity="other">Up to %s months</item>
+    </plurals>
+
+    <plurals name="loan_term_years">
+        <item quantity="one">Up to %s year</item>
+        <item quantity="other">Up to %s years</item>
+    </plurals>
+
+    <string name="cash_loan">Cash</string>
+    <string name="without_collateral_or_proof_of_income">Without collateral or proof of income</string>
+
+    <string name="mortgage">Mortgage</string>
+    <string name="on_secondary_housing_without_encumbrances">On secondary housing without encumbrances</string>
+
+    <string name="car_loan">Car</string>
+    <string name="for_a_new_car_with_no_down_payment">New vehicles, no down payment</string>
+
+    <string name="credit_card">Card</string>
+    <string name="with_interest_free_period_and_cashback">With interest-free period and cashback</string>
+
+    <string name="continue_label">Continue</string>
+    <string name="apply_label">Apply</string>
+
+    <string name="advantages">Advantages</string>
+    <string name="terms">Terms</string>
+    <string name="requirements">Requirements</string>
+
+    <string name="cash_loan_advantage_1">Cash for any purpose</string>
+    <string name="cash_loan_advantage_1_subtext">Spend the money as you wish</string>
+    <string name="cash_loan_advantage_2">Use the loan now</string>
+    <string name="cash_loan_advantage_2_subtext">Start paying within two months</string>
+
+    <string name="mortgage_advantage_1">Safe settlements</string>
+    <string name="mortgage_advantage_1_subtext">Without visiting MFC and Rosreestr</string>
+    <string name="mortgage_advantage_2">Application fully online</string>
+
+    <string name="car_loan_advantage_1">No need to arrange Casco</string>
+    <string name="car_loan_advantage_1_subtext">And other services</string>
+    <string name="car_loan_advantage_2">We will check the car in open databases</string>
+    <string name="car_loan_advantage_2_subtext">At your request</string>
+
+    <string name="card_advantage_1">We will deliver the card on the same day</string>
+    <string name="card_advantage_1_subtext">When applying before 8:00 PM (MSK)</string>
+    <string name="card_advantage_2">Cashback bonuses up to 30%%</string>
+    <string name="card_advantage_2_subtext">1 bonus = 1 %s</string>
+
+    <string name="requirement_1">Passport and SNILS</string>
+    <string name="requirement_2">Borrower\'s age from 18 to 70 years</string>
+    <string name="thats_all">That\'s all!</string>
+
+    <string name="monthly_payment">Monthly payment</string>
+    <string name="how_much_do_you_want_to_borrow">How much do you want to borrow?</string>
+    <string name="what_credit_limit_do_you_want">What credit limit do you want?</string>
+    <string name="amount_must_be_at_least">Amount must be at least %s</string>
+    <string name="limit_must_be_at_least">Limit must be at least %s</string>
+    <string name="add_amount_thousand">+%s\k</string>
+    <string name="add_amount_million">+%s\m</string>
+    <string name="for_how_long">For how long?</string>
+    <string name="fio_label">Surname, name and patronymic if any</string>
+    <string name="what_is_your_full_name">What is your full name?</string>
+    <string name="error_enter_last_and_first_name">Введите имя и фамилию</string>
+    <string name="last_name_label">Surname</string>
+    <string name="first_name_label">Name</string>
+    <string name="middle_name_label">Patronymic (if any)</string>
+    <string name="error_field_required">This field is required</string>
+    <string name="fio_placeholder">Ivanov Ivan Ivanovich</string>
+    <string name="last_name_placeholder">Ivanov</string>
+    <string name="first_name_placeholder">Ivan</string>
+    <string name="middle_name_placeholder">Ivanovich</string>
+    <string name="your_phone_number">Your phone number</string>
+    <string name="phone_number_label">Phone number</string>
+    <string name="phone_number_placeholder">9012345678</string>
+    <string name="error_invalid_phone_number">Phone number must be 10 digits</string>
+    <string name="your_email">Your email</string>
+    <string name="email_label">Email</string>
+    <string name="email_placeholder">me@ivanov.ru</string>
+    <string name="error_invalid_email">Invalid email address</string>
+    <string name="your_snils">Your SNILS</string>
+    <string name="snils_info">SNILS (Insurance Number of Individual Ledger Account) is a unique identifier in the Russian pension system. It consists of 11 digits.</string>
+    <string name="snils_label">SNILS</string>
+    <string name="snils_placeholder">123–456–789 87</string>
+    <string name="error_invalid_snils">SNILS must be 11 digits</string>
+
+    <string name="passport_data_title">Passport Data</string>
+    <string name="passport_series_number_label">Series and number</string>
+    <string name="passport_series_number_placeholder">1234 567890</string>
+    <string name="error_invalid_passport">Enter 10 digits of passport series and number</string>
+    <string name="passport_issued_by_label">Issued by</string>
+    <string name="passport_issued_by_placeholder">Department name</string>
+    <string name="passport_issue_date_label">Issue date</string>
+    <string name="passport_issue_date_placeholder">DD.MM.YYYY</string>
+    <string name="passport_department_code_label">Unit code</string>
+    <string name="passport_department_code_placeholder">123–456</string>
+    <string name="error_invalid_department_code">Enter 6 digits of department code</string>
+    <string name="error_invalid_issue_date">Enter a valid date in the format DD.MM.YYYY</string>
+    <string name="error_invalid_issue_date_day">Invalid day for the given month</string>
+    <string name="error_invalid_issue_date_month">Month must be between 01 and 12</string>
+    <string name="error_invalid_issue_date_year">Year must be between 1900 and 2100</string>
+    <string name="error_future_issue_date">Passport issue date cannot be in the future</string>
+    <string name="registration_address_label">Registration address</string>
+    <string name="registration_address_placeholder">City, street, house, apartment</string>
+    <string name="passport_info">Your passport information is required to verify your identity and process your loan application.</string>
+    <string name="passport_data">Your passport data</string>
+
+    <string name="employment_data">Employment information</string>
+    <string name="employer_name_label">Employer name</string>
+    <string name="employer_name_placeholder">Company name</string>
+    <string name="employer_inn_label">Employer INN</string>
+    <string name="employer_inn_placeholder">10 or 12 digits</string>
+    <string name="error_invalid_employer_inn">Enter 10 (legal) or 12 (individual) digits</string>
+    <string name="personal_inn_label">Your INN</string>
+    <string name="personal_inn_placeholder">12 digits</string>
+    <string name="error_invalid_personal_inn">Enter 12 digits</string>
+    <string name="monthly_income_label">Monthly income</string>
+    <string name="monthly_income_placeholder">Enter amount</string>
+    <string name="income_in_rub">Income in RUB: %1$s %2$s</string>
+    <string name="company_status_active">Active</string>
+    <string name="company_status_liquidating">Liquidating</string>
+    <string name="company_status_liquidated">Liquidated</string>
+    <string name="company_found">Company found: %s</string>
+    <string name="company_not_found">Company not found</string>
+    <string name="employees_count">Employees: %d</string>
+
+    <string name="property_address">Property address</string>
+    <string name="property_address_label">Address of the property</string>
+    <string name="property_address_placeholder">City, street, house, apartment</string>
+
+    <string name="car_brand">Car brand</string>
+    <string name="car_brand_label">Select car brand</string>
+    <string name="other">Other</string>
+    <string name="check_if_everything_is_correct">Check if everything is correct</string>
+    <string name="field">Field</string>
+    <string name="value">Value</string>
+    <string name="confirm_data_correctness">I confirm the correctness of the data</string>
+
+    <string name="summary_loan_amount">Loan amount</string>
+    <string name="summary_loan_term">Loan term</string>
+    <string name="summary_monthly_payment">Monthly payment</string>
+    <string name="summary_property_address">Property address</string>
+    <string name="summary_car_brand">Car brand</string>
+    <string name="summary_full_name">Full name</string>
+    <string name="summary_phone_number">Phone number</string>
+    <string name="summary_email">Email</string>
+    <string name="summary_snils">SNILS</string>
+    <string name="summary_passport">Passport</string>
+    <string name="summary_issued_by">Issued by</string>
+    <string name="summary_issue_date">Issue date</string>
+    <string name="summary_department_code">Unit code</string>
+    <string name="summary_registration_address">Registration address</string>
+    <string name="summary_employer">Employer</string>
+    <string name="summary_employer_inn">Employer INN</string>
+    <string name="summary_personal_inn">Personal INN</string>
+    <string name="summary_monthly_income">Monthly income</string>
+    <string name="summary_approval_probability">Approval probability</string>
+    <string name="approval_high">High</string>
+    <string name="approval_medium">Medium</string>
+    <string name="approval_low">Low</string>
+    <string name="summary_credit_limit">Credit limit</string>
+    <string name="application_submitted_successfully">Application submitted successfully</string>
+    <string name="track_application_status_in_the_applications_section">Track application status in the applications section</string>
+    <string name="go_to_applications">Go to Applications</string>
+
+    <string name="draft_dialog_title">Unfinished applications</string>
+    <string name="draft_application_from">Application from %s</string>
+    <string name="start_from_scratch">Start from scratch</string>
+
+    <string name="save_draft_dialog_title">Save draft?</string>
+    <string name="save_draft_dialog_message">Your data will be preserved. You can continue the application by selecting the corresponding product or from the Applications section.</string>
+    <string name="save_draft_confirm">Save</string>
+    <string name="save_draft_discard">Discard</string>
+
+    <plurals name="months">
+        <item quantity="one">%d month</item>
+        <item quantity="other">%d months</item>
+    </plurals>
+
+    <plurals name="years">
+        <item quantity="one">%d year</item>
+        <item quantity="other">%d years</item>
+    </plurals>
+</resources>
+

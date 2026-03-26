@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="approval_high_text">#2E7D32</color>
+    <color name="approval_high_bg">#261B5E20</color>
+    <color name="approval_medium_text">#E65100</color>
+    <color name="approval_medium_bg">#26F57F17</color>
+    <color name="approval_low_text">#C62828</color>
+    <color name="approval_low_bg">#26B71C1C</color>
+</resources>

@@ -1,0 +1,209 @@
+<resources>
+    <string name="loans">Кредиты</string>
+
+    <string name="amount">Сумма</string>
+    <string name="term">Срок</string>
+    <string name="interest_rate">Ставка</string>
+    <string name="grace_period">Льготный период</string>
+    <string name="limit">Лимит</string>
+
+    <string name="loan_max_amount">До %s %s</string>
+    <string name="loan_interest_rate">От %s%% годовых</string>
+
+    <plurals name="loan_term_days">
+        <item quantity="one">До %s дня</item>
+        <item quantity="few">До %s дней</item>
+        <item quantity="many">До %s дней</item>
+        <item quantity="other">До %s дней</item>
+    </plurals>
+    
+    <plurals name="loan_term_months">
+        <item quantity="one">До %s месяца</item>
+        <item quantity="few">До %s месяцев</item>
+        <item quantity="many">До %s месяцев</item>
+        <item quantity="other">До %s месяцев</item>
+    </plurals>
+
+    <plurals name="loan_term_years">
+        <item quantity="one">До %s года</item>
+        <item quantity="few">До %s лет</item>
+        <item quantity="many">До %s лет</item>
+        <item quantity="other">До %s лет</item>
+    </plurals>
+
+    <string name="cash_loan">Наличными</string>
+    <string name="without_collateral_or_proof_of_income">Без залога и справок о доходах</string>
+
+    <string name="mortgage">Ипотека</string>
+    <string name="on_secondary_housing_without_encumbrances">На вторичное жилье без обременений</string>
+
+    <string name="car_loan">На авто</string>
+    <string name="for_a_new_car_with_no_down_payment">Новое, без первоначального взноса</string>
+
+    <string name="credit_card">Карта</string>
+    <string name="with_interest_free_period_and_cashback">С беспроцентным периодом и кэшбеком</string>
+
+    <string name="continue_label">Продолжить</string>
+    <string name="apply_label">Оформить</string>
+
+    <string name="advantages">Преимущества</string>
+    <string name="terms">Условия</string>
+    <string name="requirements">Требования</string>
+
+    <string name="cash_loan_advantage_1">Наличные на любые цели</string>
+    <string name="cash_loan_advantage_1_subtext">Тратьте деньги как хотите</string>
+    <string name="cash_loan_advantage_2">Используйте кредит сейчас</string>
+    <string name="cash_loan_advantage_2_subtext">Начинайте платить в течение двух месяцев</string>
+
+    <string name="mortgage_advantage_1">Безопасные расчеты</string>
+    <string name="mortgage_advantage_1_subtext">Без посещения МФЦ и Росреестра</string>
+    <string name="mortgage_advantage_2">Заявка полностью онлайн</string>
+
+    <string name="car_loan_advantage_1">Не нужно оформлять Каско</string>
+    <string name="car_loan_advantage_1_subtext">И другие услуги</string>
+    <string name="car_loan_advantage_2">Проверим авто в открытых базах</string>
+    <string name="car_loan_advantage_2_subtext">По вашему запросу</string>
+
+    <string name="card_advantage_1">Доставим карту в этот же день</string>
+    <string name="card_advantage_1_subtext">При оформлении до 20:00 (МСК)</string>
+    <string name="card_advantage_2">Кэшбэк бонусами до 30%%</string>
+    <string name="card_advantage_2_subtext">1 бонус = 1 %s</string>
+
+    <string name="requirement_1">Паспорт и СНИЛС</string>
+    <string name="requirement_2">Возраст заемщика от 18 до 70 лет</string>
+    <string name="thats_all">Это всё</string>
+
+    <string name="monthly_payment">Ежемесячный платеж</string>
+    <string name="how_much_do_you_want_to_borrow">Сколько хотите занять?</string>
+    <string name="amount_must_be_at_least">Сумма должна быть не менее %s</string>
+    <string name="limit_must_be_at_least">Лимит должен быть не менее %s</string>
+    <string name="add_amount_thousand">+%s тыс.</string>
+    <string name="add_amount_million">+%s млн.</string>
+    <string name="for_how_long">На какой срок?</string>
+    <string name="what_credit_limit_do_you_want">Какой кредитный лимит хотите?</string>
+    <string name="fio_label">Фамилия, имя, отчество (при наличии)</string>
+    <string name="what_is_your_full_name">Как вас зовут?</string>
+    <string name="error_enter_last_and_first_name">Введите имя и фамилию</string>
+    <string name="last_name_label">Фамилия</string>
+    <string name="first_name_label">Имя</string>
+    <string name="middle_name_label">Отчество (при наличии)</string>
+    <string name="error_field_required">Это поле обязательно</string>
+    <string name="fio_placeholder">Иванов Иван Иванович</string>
+    <string name="last_name_placeholder">Иванов</string>
+    <string name="first_name_placeholder">Иван</string>
+    <string name="middle_name_placeholder">Иванович</string>
+    <string name="your_phone_number">Ваш номер телефона</string>
+    <string name="phone_number_label">Номер телефона</string>
+    <string name="phone_number_placeholder">9012345678</string>
+    <string name="error_invalid_phone_number">Номер телефона должен содержать 10 цифр</string>
+    <string name="your_email">Ваша электронная почта</string>
+    <string name="email_label">Электронная почта</string>
+    <string name="email_placeholder">me@ivanov.ru</string>
+    <string name="error_invalid_email">Введите корректный адрес электронной почты</string>
+    <string name="your_snils">Ваш СНИЛС</string>
+    <string name="snils_info">СНИЛС (Страховой номер индивидуального лицевого счёта) — это уникальный номер в системе пенсионного страхования России. Состоит из 11 цифр.</string>
+    <string name="snils_label">СНИЛС</string>
+    <string name="snils_placeholder">123–456–789 87</string>
+    <string name="error_invalid_snils">СНИЛС должен содержать 11 цифр</string>
+
+    <string name="passport_data_title">Паспортные данные</string>
+    <string name="passport_series_number_label">Серия и номер</string>
+    <string name="passport_series_number_placeholder">1234 567890</string>
+    <string name="error_invalid_passport">Введите 10 цифр серии и номера паспорта</string>
+    <string name="passport_issued_by_label">Кем выдан</string>
+    <string name="passport_issued_by_placeholder">Наименование подразделения</string>
+    <string name="passport_issue_date_label">Дата выдачи</string>
+    <string name="passport_issue_date_placeholder">ДД.ММ.ГГГГ</string>
+    <string name="passport_department_code_label">Код органа</string>
+    <string name="passport_department_code_placeholder">123–456</string>
+    <string name="error_invalid_department_code">Введите 6 цифр кода подразделения</string>
+    <string name="registration_address_label">Адрес регистрации</string>
+    <string name="registration_address_placeholder">Город, улица, дом, квартира</string>
+    <string name="error_invalid_issue_date">Введите корректную дату в формате ДД.ММ.ГГГГ</string>
+    <string name="error_invalid_issue_date_day">Некорректный день для указанного месяца</string>
+    <string name="error_invalid_issue_date_month">Месяц должен быть от 01 до 12</string>
+    <string name="error_invalid_issue_date_year">Год должен быть от 1900 до 2100</string>
+    <string name="error_future_issue_date">Дата выдачи паспорта не может быть в будущем</string>
+    <string name="passport_info">Паспортные данные необходимы для проверки личности и оформления заявки на кредит.</string>
+    <string name="passport_data">Ваши паспортные данные</string>
+
+    <string name="employment_data">Информация о занятости</string>
+    <string name="employer_name_label">Название организации</string>
+    <string name="employer_name_placeholder">Наименование компании</string>
+    <string name="employer_inn_label">ИНН работодателя</string>
+    <string name="employer_inn_placeholder">10 или 12 цифр</string>
+    <string name="error_invalid_employer_inn">Введите 10 (юрлицо) или 12 (ИП) цифр</string>
+    <string name="personal_inn_label">Ваш ИНН</string>
+    <string name="personal_inn_placeholder">12 цифр</string>
+    <string name="error_invalid_personal_inn">Введите 12 цифр</string>
+    <string name="monthly_income_label">Ежемесячный доход</string>
+    <string name="monthly_income_placeholder">Введите сумму</string>
+    <string name="income_in_rub">Доход в рублях: %1$s %2$s</string>
+    <string name="company_status_active">Действующая</string>
+    <string name="company_status_liquidating">В стадии ликвидации</string>
+    <string name="company_status_liquidated">Ликвидирована</string>
+    <string name="company_found">Найдена компания: %s</string>
+    <string name="company_not_found">Компания не найдена</string>
+    <string name="employees_count">Сотрудников: %d</string>
+
+    <string name="property_address">Адрес недвижимости</string>
+    <string name="property_address_label">Адрес недвижимости</string>
+    <string name="property_address_placeholder">Город, улица, дом, квартира</string>
+
+    <string name="car_brand">Марка автомобиля</string>
+    <string name="car_brand_label">Марка автомобиля</string>
+    <string name="other">Другое</string>
+    <string name="check_if_everything_is_correct">Проверьте, что всё верно</string>
+    <string name="field">Поле</string>
+    <string name="value">Значение</string>
+    <string name="confirm_data_correctness">Подтверждаю правильность данных</string>
+
+    <string name="summary_loan_amount">Сумма кредита</string>
+    <string name="summary_loan_term">Срок кредита</string>
+    <string name="summary_monthly_payment">Ежемесячный платёж</string>
+    <string name="summary_property_address">Адрес недвижимости</string>
+    <string name="summary_car_brand">Марка автомобиля</string>
+    <string name="summary_full_name">ФИО</string>
+    <string name="summary_phone_number">Телефон</string>
+    <string name="summary_email">Email</string>
+    <string name="summary_snils">СНИЛС</string>
+    <string name="summary_passport">Паспорт</string>
+    <string name="summary_issued_by">Кем выдан</string>
+    <string name="summary_issue_date">Дата выдачи</string>
+    <string name="summary_department_code">Код подразделения</string>
+    <string name="summary_registration_address">Адрес регистрации</string>
+    <string name="summary_employer">Работодатель</string>
+    <string name="summary_employer_inn">ИНН работодателя</string>
+    <string name="summary_personal_inn">Личный ИНН</string>
+    <string name="summary_monthly_income">Ежемесячный доход</string>
+    <string name="summary_approval_probability">Вероятность одобрения</string>
+    <string name="approval_high">Высокая</string>
+    <string name="approval_medium">Средняя</string>
+    <string name="approval_low">Низкая</string>
+    <string name="summary_credit_limit">Желаемый лимит</string>
+    <string name="application_submitted_successfully">Заявка успешно отправлена</string>
+    <string name="track_application_status_in_the_applications_section">Отслеживайте статус заявки в разделе "Заявки"</string>
+    <string name="go_to_applications">Перейти в "Заявки"</string>
+
+    <string name="draft_dialog_title">Незавершённые заявки</string>
+    <string name="draft_application_from">Заявка от %s</string>
+    <string name="start_from_scratch">Начать с начала</string>
+
+    <string name="save_draft_dialog_title">Сохранить черновик?</string>
+    <string name="save_draft_dialog_message">Введённые данные не будут потеряны. Вы сможете продолжить оформление, нажав на соответствующий продукт или из раздела «Заявки».</string>
+    <string name="save_draft_confirm">Сохранить</string>
+    <string name="save_draft_discard">Не сохранять</string>
+
+    <plurals name="months">
+        <item quantity="one">%d месяц</item>
+        <item quantity="few">%d месяца</item>
+        <item quantity="many">%d месяцев</item>
+        <item quantity="other">%d месяцев</item>
+    </plurals>
+    <plurals name="years">
+        <item quantity="one">%d год</item>
+        <item quantity="few">%d года</item>
+        <item quantity="many">%d лет</item>
+        <item quantity="other">%d лет</item>
+    </plurals>
+</resources>

@@ -1,0 +1,116 @@
+<resources>
+    <string name="applications">Заявки</string>
+    <string name="submitted_applications">Отправленные заявки</string>
+    <string name="drafts">Черновики</string>
+    <string name="no_applications">Заявок пока нет</string>
+    <string name="no_drafts">Черновиков пока нет</string>
+    <string name="application_from">Заявка от %s</string>
+    <string name="application_detail">Детали заявки</string>
+
+    <!-- Status badges -->
+    <string name="submitted">Отправлена</string>
+    <string name="archived">Архивирована</string>
+    <string name="draft">Черновик</string>
+    <string name="imported">Импортирована</string>
+
+    <!-- Actions -->
+    <string name="edit">Редактировать</string>
+    <string name="delete">Удалить</string>
+    <string name="filter">Фильтр</string>
+    <string name="cancel">Отмена</string>
+    <string name="more_options">Ещё</string>
+    <string name="continue_editing">Продолжить</string>
+    <string name="export_json">Экспорт JSON</string>
+    <string name="export_csv">Экспорт CSV</string>
+    <string name="import_json">Импорт JSON</string>
+    <string name="import_csv">Импорт CSV</string>
+
+    <!-- Dialogs -->
+    <string name="edit_application_title">Редактирование заявки</string>
+    <string name="edit_application_message">Текущая заявка будет архивирована, а на её основе будет создана новая. Продолжить?</string>
+    <string name="delete_application_title">Удаление заявки</string>
+    <string name="delete_application_message">Заявка будет удалена безвозвратно. Это действие нельзя отменить.</string>
+    <string name="delete_draft_title">Удаление черновика</string>
+    <string name="delete_draft_message">Черновик будет удалён безвозвратно. Это действие нельзя отменить.</string>
+    <string name="imported_application">Импортированная заявка</string>
+    <string name="edited_application">Отредактированная заявка (предыдущая версия архивирована)</string>
+
+    <!-- Detail sections -->
+    <string name="loan_params_section">Параметры кредита</string>
+    <string name="personal_data_section">Персональные данные</string>
+    <string name="passport_section">Паспортные данные</string>
+    <string name="employment_section">Занятость</string>
+
+    <!-- Detail fields -->
+    <string name="amount_label">Сумма</string>
+    <string name="term_label">Срок</string>
+    <string name="property_address_label">Адрес объекта</string>
+    <string name="car_brand_label">Марка автомобиля</string>
+    <string name="last_name_label">Фамилия</string>
+    <string name="first_name_label">Имя</string>
+    <string name="middle_name_label">Отчество</string>
+    <string name="phone_label">Телефон</string>
+    <string name="email_label">Электронная почта</string>
+    <string name="snils_label">СНИЛС</string>
+    <string name="passport_series_number_label">Серия и номер</string>
+    <string name="issued_by_label">Кем выдан</string>
+    <string name="issue_date_label">Дата выдачи</string>
+    <string name="department_code_label">Код подразделения</string>
+    <string name="registration_address_label">Адрес регистрации</string>
+    <string name="employer_name_label">Работодатель</string>
+    <string name="employer_inn_label">ИНН работодателя</string>
+    <string name="personal_inn_label">Личный ИНН</string>
+    <string name="monthly_income_label">Ежемесячный доход</string>
+
+    <!-- Snackbar messages -->
+    <string name="application_deleted">Заявка удалена</string>
+    <string name="application_not_found">Заявка не найдена</string>
+    <string name="application_imported">Заявка импортирована</string>
+    <string name="applications_imported">Заявки импортированы</string>
+    <string name="draft_deleted">Черновик удалён</string>
+    <string name="delete_error">Ошибка при удалении</string>
+    <string name="import_error">Ошибка импорта: %s</string>
+
+    <!-- Filter -->
+    <string name="filter_loan_type">Тип кредита</string>
+    <string name="filter_amount_range">Диапазон суммы</string>
+    <string name="filter_term_range">Диапазон срока (мес.)</string>
+    <string name="filter_from">От</string>
+    <string name="filter_to">До</string>
+    <string name="filter_show_imported">Показывать импортированные</string>
+    <string name="filter_reset">Сбросить</string>
+    <string name="filter_apply">Применить</string>
+    <string name="filter_active">Фильтр активен</string>
+    <string name="filter_sort_by">Сортировать по</string>
+    <string name="sort_date_newest">Дата: Сначала новые</string>
+    <string name="sort_date_oldest">Дата: Сначала старые</string>
+    <string name="sort_amount_high">Сумма: Сначала большие</string>
+    <string name="sort_amount_low">Сумма: Сначала меньшие</string>
+    <string name="exporting">Экспорт…</string>
+    <string name="export_saved">Файл успешно сохранён</string>
+    <string name="export_error">Ошибка экспорта: %s</string>
+    <string name="importing">Импорт…</string>
+    <string name="import_error_missing_field">Ошибка импорта: отсутствует обязательное поле «%s»</string>
+    <string name="import_error_unknown_field">Предупреждение: неизвестное поле «%s» будет проигнорировано</string>
+    <string name="import_error_invalid_format">Ошибка импорта: неверный формат файла</string>
+    <string name="view_application">Сводка заявки</string>
+    <string name="field_header">Поле</string>
+    <string name="value_header">Значение</string>
+    <string name="loan_type_cash">Потребительский кредит</string>
+    <string name="loan_type_mortgage">Ипотека</string>
+    <string name="loan_type_car">Автокредит</string>
+    <string name="loan_type_card">Кредитная карта</string>
+
+    <plurals name="months">
+        <item quantity="one">%d месяц</item>
+        <item quantity="few">%d месяца</item>
+        <item quantity="many">%d месяцев</item>
+        <item quantity="other">%d месяцев</item>
+    </plurals>
+    <plurals name="years">
+        <item quantity="one">%d год</item>
+        <item quantity="few">%d года</item>
+        <item quantity="many">%d лет</item>
+        <item quantity="other">%d лет</item>
+    </plurals>
+</resources>

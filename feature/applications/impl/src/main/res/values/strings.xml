@@ -1,0 +1,113 @@
+<resources>
+    <string name="applications">Applications</string>
+    <string name="submitted_applications">Submitted applications</string>
+    <string name="drafts">Drafts</string>
+    <string name="no_applications">No applications yet</string>
+    <string name="no_drafts">No drafts yet</string>
+    <string name="application_from">Application from %s</string>
+    <string name="application_detail">Application details</string>
+
+    <!-- Status badges -->
+    <string name="submitted">Submitted</string>
+    <string name="archived">Archived</string>
+    <string name="draft">Draft</string>
+    <string name="imported">Imported</string>
+
+    <!-- Actions -->
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="filter">Filter</string>
+    <string name="cancel">Cancel</string>
+    <string name="more_options">More options</string>
+    <string name="continue_editing">Continue</string>
+    <string name="export_json">Export JSON</string>
+    <string name="export_csv">Export CSV</string>
+    <string name="import_json">Import JSON</string>
+    <string name="import_csv">Import CSV</string>
+
+    <!-- Dialogs -->
+    <string name="edit_application_title">Edit application</string>
+    <string name="edit_application_message">The current application will be archived and a new one will be created based on it. Continue?</string>
+    <string name="delete_application_title">Delete application</string>
+    <string name="delete_application_message">This application will be permanently deleted. This action cannot be undone.</string>
+    <string name="delete_draft_title">Delete draft</string>
+    <string name="delete_draft_message">This draft will be permanently deleted. This action cannot be undone.</string>
+    <string name="imported_application">Imported application</string>
+    <string name="edited_application">Edited application (previous version archived)</string>
+
+    <!-- Detail sections -->
+    <string name="loan_params_section">Loan parameters</string>
+    <string name="personal_data_section">Personal data</string>
+    <string name="passport_section">Passport data</string>
+    <string name="employment_section">Employment</string>
+
+    <!-- Detail fields -->
+    <string name="amount_label">Amount</string>
+    <string name="term_label">Term</string>
+    <string name="property_address_label">Property address</string>
+    <string name="car_brand_label">Car brand</string>
+    <string name="last_name_label">Last name</string>
+    <string name="first_name_label">First name</string>
+    <string name="middle_name_label">Middle name</string>
+    <string name="phone_label">Phone</string>
+    <string name="email_label">Email</string>
+    <string name="snils_label">SNILS</string>
+    <string name="passport_series_number_label">Series and number</string>
+    <string name="issued_by_label">Issued by</string>
+    <string name="issue_date_label">Issue date</string>
+    <string name="department_code_label">Department code</string>
+    <string name="registration_address_label">Registration address</string>
+    <string name="employer_name_label">Employer</string>
+    <string name="employer_inn_label">Employer INN</string>
+    <string name="personal_inn_label">Personal INN</string>
+    <string name="monthly_income_label">Monthly income</string>
+    <string name="loan_type_cash">Cash</string>
+    <string name="loan_type_mortgage">Mortgage</string>
+    <string name="loan_type_car">Car</string>
+    <string name="loan_type_card">Card</string>
+
+    <!-- Snackbar messages -->
+    <string name="application_deleted">Application deleted</string>
+    <string name="application_not_found">Application not found</string>
+    <string name="application_imported">Application imported</string>
+    <string name="applications_imported">Applications imported</string>
+    <string name="draft_deleted">Draft deleted</string>
+    <string name="delete_error">Error deleting</string>
+    <string name="import_error">Import error: %s</string>
+
+    <!-- Filter -->
+    <string name="filter_loan_type">Loan type</string>
+    <string name="filter_amount_range">Amount range</string>
+    <string name="filter_term_range">Term range (months)</string>
+    <string name="filter_from">From</string>
+    <string name="filter_to">To</string>
+    <string name="filter_show_imported">Show imported</string>
+    <string name="filter_reset">Reset</string>
+    <string name="filter_apply">Apply</string>
+    <string name="filter_active">Filter active</string>
+    <string name="filter_sort_by">Sort by</string>
+    <string name="sort_date_newest">Date: Newest first</string>
+    <string name="sort_date_oldest">Date: Oldest first</string>
+    <string name="sort_amount_high">Amount: High to low</string>
+    <string name="sort_amount_low">Amount: Low to high</string>
+    <string name="exporting">Exporting…</string>
+    <string name="export_saved">File saved successfully</string>
+    <string name="export_error">Export error: %s</string>
+    <string name="importing">Importing…</string>
+    <string name="import_error_missing_field">Import error: missing required field \"%s\"</string>
+    <string name="import_error_unknown_field">Import warning: unknown field \"%s\" will be ignored</string>
+    <string name="import_error_invalid_format">Import error: invalid file format</string>
+    <string name="view_application">Application summary</string>
+    <string name="field_header">Field</string>
+    <string name="value_header">Value</string>
+
+    <plurals name="months">
+        <item quantity="one">%d month</item>
+        <item quantity="other">%d months</item>
+    </plurals>
+
+    <plurals name="years">
+        <item quantity="one">%d year</item>
+        <item quantity="other">%d years</item>
+    </plurals>
+</resources>
